@@ -8,6 +8,11 @@
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=flat-square)
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square)
 ![Privacy](https://img.shields.io/badge/privacy-zero%20data%20leak-22C55E?style=flat-square)
+![Release](https://img.shields.io/github/v/release/DEBJITTECH/NetPulse?style=flat-square&color=00E5FF)
+
+<br />
+
+[**Download `NetPulse.exe` (Latest Release)**](https://github.com/DEBJITTECH/NetPulse/releases/latest) · [Security Policy](SECURITY.md) · [Privacy Policy](PRIVACY.md)
 
 <br />
 
