@@ -22,7 +22,7 @@ Minimalist, modern floating Windows internet speed monitor widget with bold digi
 
 ### 1. Clone the repository
 ```powershell
-git clone https://github.com/<your-username>/NetPulse.git
+git clone https://github.com/DEBJITTECH/NetPulse.git
 cd NetPulse
 ```
 
